@@ -21,7 +21,8 @@
 
 💬 以下是**个人公众号**
 
-<img src="https://ckcsec.oss-cn-hangzhou.aliyuncs.com/img/friend.png"  style="width:80%;display:inline-block"> 
+<img width="2092" height="624" alt="扫码_搜索联合传播样式-标准色版" src="https://github.com/user-attachments/assets/1ffdfe03-792e-4ea4-99aa-4d2b5c3b5f71" />
+
 
 
 - 💞会尝试上传我开发的一些安全工具和其它开源项目
