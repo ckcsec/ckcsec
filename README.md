@@ -4,7 +4,6 @@
 
 - 👋 Hi, My ID is [ckcsec](https://twitter.com/ckcsec), 你可以叫我ckcsec
 - 👀 I'm good at 渗透测试、工具开发和情报分析
-- 🌱 I'm currently learning Web3
 - 📫 日常活跃于各大平台, 推特ID [@ckcsec](https://twitter.com/ckcsec)
 - 👋 My Blog: [https://wiki.ckcsec.com/](https://wiki.ckcsec.com/)
 - 💞️ 感谢Github开源社区
@@ -13,9 +12,10 @@
 
 # About MyTeam
 
-我的团队为**零际安全团队**
+我的团队为**CKCsec安全研究院**
 
-- 💞️ 团队公众号“**零际安全团队 · CKCsec安全研究院**”，欢迎各位师傅进行合作
+- 💞️ 团队公众号“** CKCsec安全研究院**”，欢迎各位师傅进行合作
+- 🌱 我们能做什么：[https://www.ckcsec.com/](https://www.ckcsec.com/)
 - 👋 MyTeam E-Mail: admin@ckcsec.com
 - 📫 我的微信：Y2tjc2Vj=, 如有需要可以联系我
 
