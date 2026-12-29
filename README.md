@@ -14,7 +14,7 @@
 
 我的团队为**CKCsec安全研究院**
 
-- 💞️ 团队公众号“** CKCsec安全研究院**”，欢迎各位师傅进行合作
+- 💞️ 团队公众号**CKCsec安全研究院**，欢迎各位师傅进行合作
 - 🌱 我们能做什么：[https://www.ckcsec.com/](https://www.ckcsec.com/)
 - 👋 MyTeam E-Mail: admin@ckcsec.com
 - 📫 我的微信：Y2tjc2Vj=, 如有需要可以联系我
